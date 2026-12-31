@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeasinsharkar.github.io/yeasin-arafat-portfolio/sitemap.xml
