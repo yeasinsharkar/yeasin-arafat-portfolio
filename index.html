@@ -276,12 +276,13 @@ background:linear-gradient(180deg,rgba(5,5,5,.25),rgba(5,5,5,.94)),url('assets/p
         <div class="mini-name">Yeasin<br>Arafat</div>
         <p class="mini-role">Content Creator &amp; Business Strategist</p>
         <p>Hey! I build digital brands where creative storytelling meets business strategy — content systems, social media growth, AI-powered workflows, and video that holds attention.</p>
-        <div class="mini-stats"><div><b>4</b><small>Brands Built</small></div><div><b>5</b><small>Core Skills</small></div><div><b>5</b><small>Services</small></div></div>
+        <div class="mini-stats"><div><b>5</b><small>Projects Built</small></div><div><b>5</b><small>Core Skills</small></div><div><b>5</b><small>Services</small></div></div>
         <div class="mini-cards">
           <div><span>Project 01</span>MIND FORGE</div>
           <div><span>Project 02</span>Boundary &amp; Beyond</div>
           <div><span>Project 03</span>Stories by Yeasin</div>
           <div><span>Project 04</span>Slash</div>
+          <div><span>Project 05</span>Intelligent Code Reviewer</div>
         </div>
         <p style="margin-top:28px">Design. Create. Strategize. Inspire. — Turning ideas into digital experiences for business owners, entrepreneurs, companies, and agencies.</p>
       </div>
@@ -399,6 +400,7 @@ background:linear-gradient(180deg,rgba(5,5,5,.25),rgba(5,5,5,.94)),url('assets/p
     <figure class="reveal"><small>Social Media</small><figcaption>Boundary &amp; Beyond</figcaption><p>Every Match. Every Moment.</p></figure>
     <figure class="reveal"><small>Video Editing</small><figcaption>Stories by Yeasin</figcaption><p>English mystery, thriller &amp; horror.</p></figure>
     <figure class="reveal"><small>Business Projects</small><figcaption>Slash</figcaption><p>Cut Through The Noise.</p></figure>
+    <figure class="reveal"><small>AI Tools</small><figcaption>Intelligent Code Reviewer</figcaption><p>Paste code. Get a senior review.</p></figure>
   </div>
 </section>
 
@@ -434,7 +436,8 @@ const projects=[
 ["MIND FORGE","Build Your Mind. Shape Your Future.","Content Creation","An international Facebook brand for English-speaking markets combining motivation and mindset, self-improvement, education, and future skills — produced with cinematic storytelling, animation, and professional voiceover.","https://www.facebook.com/BuildMindForge"],
 ["Boundary & Beyond","Every Match. Every Moment.","Social Media","A Bangladesh-first cricket and football Facebook page publishing bilingual (Bengali + English) Reels and researched image posts with strict fact-checking.","https://www.facebook.com/BoundaryBeyondSports"],
 ["Stories by Yeasin","English mystery, thriller & horror storytelling","Video Editing","A YouTube storytelling channel producing English mystery, thriller, and horror series for USA, Europe, and Canada audiences, with Shorts cutdowns feeding long-form episodes.","https://www.youtube.com/@storiesbyyeasin"],
-["Slash","Cut Through The Noise.","Business Projects","A social media agency being built with a three-person core team — premium black-and-white brand identity, client portal, orders, wallet, and team workspace.","https://github.com/yeasinsharkar/slash-agency-app"]];
+["Slash","Cut Through The Noise.","Business Projects","A social media agency being built with a three-person core team — premium black-and-white brand identity, client portal, orders, wallet, and team workspace.","https://github.com/yeasinsharkar/slash-agency-app"],
+["Intelligent Code Reviewer","AI Code Reviewer — paste code, get a senior review.","AI Tools","An AI code review tool that scores security, bugs, performance and readability with line-by-line fixes — instant offline review in the browser, optional deep AI review via local Ollama or your own API key, plus a Python CLI. Open source on GitHub and fully usable locally.","https://yeasinsharkar.github.io/intelligent-code-reviewer/"]];
 
 document.getElementById('skillCards').innerHTML=skills.map((s,i)=>`<article class="card reveal"><p class="num">0${i+1}</p><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join('');
 document.getElementById('serviceCards').innerHTML=services.map((s,i)=>`<article class="card reveal"><p class="num">0${i+1}</p><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map(b=>`<li>${b}</li>`).join('')}</ul><p style="margin-top:20px"><a class="cta-ghost" href="#contact">Start This Project</a></p></article>`).join('');
